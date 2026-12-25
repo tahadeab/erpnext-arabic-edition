@@ -1,0 +1,12 @@
+diff --git a/pyproject.toml b/pyproject.toml
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -10,6 +10,8 @@ dynamic = ["version"]
+ dependencies = [
+     # Core dependencies
+     "Unidecode~=1.4.0",
++    # دعم التقويم الهجري (أم القرى) — النسخة العربية من ERPNext
++    "hijridate~=2.3.0",
+     "barcodenumber~=0.5.0",
+     "rapidfuzz~=3.14.3",
+     "holidays~=0.87",
