@@ -1,5 +1,7 @@
 # ERPNext Arabic Edition — Arabic Localization Kit 🇾🇪🇸🇦
 
+[![CI](https://github.com/tahadeab/erpnext-arabic-edition/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/erpnext-arabic-edition/actions/workflows/ci.yml)
+
 **تعريب شبه كامل لواجهة ERPNext (99.99% — 10,426 من 10,427 سلسلة) + التقويم الهجري (أم القرى) + بوابات الدفع العربية (Moyasar / Tap) + مثبّت Windows + تحديث تلقائي من المشروع الأصلي.**
 
 > هذا المستودع هو **حزمة تعديلات (overlay kit)** مستقلة مستخرجة من الفورك السابق `tahadeab/erpnext_Arabic` (فرع من [frappe/erpnext](https://github.com/frappe/erpnext))، بحيث تبقى كل المساهمات العربية موثّقة وقابلة للتطبيق فوق أحدث نسخة من ERPNext بدون الحاجة للفورك ضخم الحجم.

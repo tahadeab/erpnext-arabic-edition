@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install gettext
+        run: sudo apt-get update && sudo apt-get install -y gettext
+
+      - name: Check shell scripts
+        run: |
+          bash -n scripts/apply_overlay.sh
+          bash -n scripts/sync_from_upstream.sh
+          bash -n installer/docker/nginx-entrypoint.sh
+
+      - name: Compile Python overlay
+        run: python -m compileall -q erpnext/arabic_utils
+
+      - name: Validate Arabic translation catalogue
+        run: msgfmt --check-format --statistics -o /dev/null erpnext/locale/ar.po
+
+      - name: Validate YAML files
+        run: |
+          python -m pip install --quiet pyyaml
+          python - <<'PY'
+          import glob
+          import yaml
+
+          paths = sorted(glob.glob("automation/*.yml") + glob.glob("installer/docker/*.yml"))
+          assert paths, "no YAML files found"
+          for path in paths:
+              with open(path, encoding="utf-8") as fh:
+                  yaml.safe_load(fh)
+              print("ok", path)
+          PY
