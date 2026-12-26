@@ -38,7 +38,7 @@ jobs:
         run: python -m compileall -q erpnext/arabic_utils
 
       - name: Validate Arabic translation catalogue
-        run: msgfmt --check-format --statistics -o /dev/null erpnext/locale/ar.po
+        run: msgfmt --check --statistics -o /dev/null erpnext/locale/ar.po
 
       - name: Validate YAML files
         run: |
