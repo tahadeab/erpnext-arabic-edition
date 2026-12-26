@@ -258,19 +258,16 @@ msgstr "% تم إرجاعه"
 #. Description of the '% Amount Billed' (Percent) field in DocType 'Sales
 #. Order'
 #: erpnext/selling/doctype/sales_order/sales_order.json
-#, python-format
 msgid "% of materials billed against this Sales Order"
 msgstr "% من المواد التي تم فوترها ضد أمر البيع هذا"
 
 #. Description of the '% Delivered' (Percent) field in DocType 'Pick List'
 #: erpnext/stock/doctype/pick_list/pick_list.json
-#, python-format
 msgid "% of materials delivered against this Pick List"
 msgstr "النسبة المئوية من المواد المسلمة مقابل هذه القائمة"
 
 #. Description of the '%  Delivered' (Percent) field in DocType 'Sales Order'
 #: erpnext/selling/doctype/sales_order/sales_order.json
-#, python-format
 msgid "% of materials delivered against this Sales Order"
 msgstr "النسبة المئوية للمواد التي تم تسليمها ضد هذا الأمر المتعلق بالبيع"
 
@@ -11546,7 +11543,6 @@ msgstr "تحقق مما إذا كان إدخال نقل المواد غير مط
 #. Description of the 'Not Applicable' (Check) field in DocType 'Item Tax
 #. Template Detail'
 #: erpnext/accounts/doctype/item_tax_template_detail/item_tax_template_detail.json
-#, python-format
 msgid "Check if this tax is not applicable to items (distinct from 0% rate)"
 msgstr ""
 "التحقق مما إذا كانت هذه الضريبة لا تنطبق على البنود (محددة من معدل ٠٪)"
@@ -26824,7 +26820,6 @@ msgstr ""
 "المعني وفقًا لإنفاقهم"
 
 #: banking/src/components/features/BankReconciliation/Rules/RuleForm.tsx:753
-#, python-format
 msgid ""
 "In this case, the amount will be calculated as 25% of the transaction "
 "amount. If the transaction amount is 200, then this will be calculated as "
@@ -44341,7 +44336,6 @@ msgid "Proforma emailed"
 msgstr "Proformamailed"
 
 #: erpnext/projects/doctype/task/task.py:157
-#, python-format
 msgid "Progress % for a task cannot be more than 100."
 msgstr "لا يمكن أن تتجاوز نسبة التقدم في مهمة ما 100%."
 
@@ -69616,7 +69610,6 @@ msgid "{0}% Delivered"
 msgstr "{0}% Delivered"
 
 #: erpnext/accounts/doctype/payment_term/payment_term.js:15
-#, python-format
 msgid "{0}% of total invoice value will be given as discount."
 msgstr "{0}% من مجموع قيمة الفواتير ستمنح كخصم."
 
