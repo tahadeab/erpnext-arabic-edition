@@ -40,6 +40,9 @@ jobs:
       - name: Validate Arabic translation catalogue
         run: msgfmt --check --check-format --statistics -o /dev/null erpnext/locale/ar.po
 
+      - name: Verify Arabic translation coverage (>= 99.9%)
+        run: python scripts/translation_stats.py --min-coverage 99.9
+
       - name: Validate YAML files
         run: |
           python -m pip install --quiet pyyaml

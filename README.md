@@ -24,6 +24,17 @@
 - صيغ الجمع العربية الست في ترويسة ملف الترجمة.
 - التفاصيل الكاملة في [ARABIC_EDITION.md](ARABIC_EDITION.md).
 
+**إثبات الرقم (قابل للتحقق محلياً وفي CI):**
+
+```bash
+python scripts/translation_stats.py
+# total: 10427 | translated: 10426 | untranslated: 1 | fuzzy: 0
+# coverage: 99.9904%
+python scripts/translation_stats.py --min-coverage 99.9
+```
+
+> يتضمن CI خطوة `translation_stats.py --min-coverage 99.9`، وخطوة `msgfmt --statistics`، فلا يمكن أن تنخفض التغطية عن 99.9% دون فشل البناء.
+
 ### 2) التقويم الهجري (أم القرى) داخل النظام
 - عرض تلقائي للتاريخ الهجري بجانب الميلادي في **10 نماذج** (فواتير البيع/الشراء، أوامر البيع/الشراء، إشعارات التسليم، عروض الأسعار، حركات المخزون، سندات القبض، القيود، طلبات الإجازة).
 - وحدات API للتحويل بين التقويمين (`api_gregorian_to_hijri` / `api_hijri_to_gregorian`).
