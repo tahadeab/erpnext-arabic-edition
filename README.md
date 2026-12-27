@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/tahadeab/erpnext-arabic-edition/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/erpnext-arabic-edition/actions/workflows/ci.yml)
 
+> ⏱️ **في 30 ثانية:** حزمة تعريب جاهزة لـ ERPNext — واجهة عربية بنسبة 99.99% (10,426 من 10,427 سلسلة، يتحقق منها سكربت وCI)، تقويم هجري (أم القرى)، بوابات Moyasar/Tap، ومثبّت Windows. التثبيت عبر [Releases](https://github.com/tahadeab/erpnext-arabic-edition/releases/latest) أو اتباع [`ARABIC_EDITION.md`](ARABIC_EDITION.md).
+
 **تعريب شبه كامل لواجهة ERPNext (99.99% — 10,426 من 10,427 سلسلة) + التقويم الهجري (أم القرى) + بوابات الدفع العربية (Moyasar / Tap) + مثبّت Windows + تحديث تلقائي من المشروع الأصلي.**
 
 > هذا المستودع هو **حزمة تعديلات (overlay kit)** مستقلة مستخرجة من الفورك السابق `tahadeab/erpnext_Arabic` (فرع من [frappe/erpnext](https://github.com/frappe/erpnext))، بحيث تبقى كل المساهمات العربية موثّقة وقابلة للتطبيق فوق أحدث نسخة من ERPNext بدون الحاجة للفورك ضخم الحجم.
